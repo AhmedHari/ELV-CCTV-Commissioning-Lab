@@ -1,0 +1,16 @@
+{
+  "site":"Fictional office training lab",
+  "policy":{"max_permanent_link_m":90,"poe_reserve_percent":20,"storage_overhead_percent":15,"retention_days":14},
+  "camera_subnet":"10.31.40.0/24",
+  "camera_vlan":40,
+  "nvr":{"usable_tb":8,"max_ingest_mbps":80,"ip":"10.31.40.10"},
+  "switches":[{"id":"SW-ELV-01","poe_budget_w":120,"per_port_max_w":30,"ports":8,"uplink_mbps":1000}],
+  "devices":[
+    {"id":"CAM-01","zone":"training zone A","switch":"SW-ELV-01","port":1,"ip":"10.31.40.21","length_m":35,"watts":9,"mbps":4},
+    {"id":"CAM-02","zone":"training zone B","switch":"SW-ELV-01","port":2,"ip":"10.31.40.22","length_m":56,"watts":11,"mbps":4},
+    {"id":"CAM-03","zone":"training zone C","switch":"SW-ELV-01","port":3,"ip":"10.31.40.23","length_m":66,"watts":13,"mbps":6},
+    {"id":"CAM-04","zone":"training zone D","switch":"SW-ELV-01","port":4,"ip":"10.31.40.24","length_m":44,"watts":10,"mbps":4},
+    {"id":"CAM-05","zone":"training zone E","switch":"SW-ELV-01","port":5,"ip":"10.31.40.25","length_m":72,"watts":15,"mbps":6},
+    {"id":"CAM-06","zone":"training zone F","switch":"SW-ELV-01","port":6,"ip":"10.31.40.26","length_m":81,"watts":12,"mbps":4}
+  ]
+}

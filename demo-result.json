@@ -1,0 +1,38 @@
+{
+  "scope": "fictional design and synthetic commissioning measurements; no physical device tested",
+  "design": {
+    "design_status": "PASS",
+    "issues": [],
+    "switch_capacity": {
+      "SW-ELV-01": {
+        "watts": 70.0,
+        "mbps": 28.0,
+        "ports": 6,
+        "usable_w": 96.0,
+        "free_ports": 2
+      }
+    },
+    "camera_count": 6,
+    "total_recording_mbps": 28,
+    "required_usable_tb": 4.869,
+    "nvr_usable_tb": 8,
+    "retention_days": 14
+  },
+  "commissioning": {
+    "status": "HOLD",
+    "results": {
+      "CAM-01": "PASS",
+      "CAM-02": "PASS",
+      "CAM-03": "Cabling: inspect terminations and retest",
+      "CAM-04": "Recording: check NVR configuration, disk and retention",
+      "CAM-05": "PASS",
+      "CAM-06": "PASS"
+    },
+    "issues": [
+      "CAM-03: Cabling: inspect terminations and retest",
+      "CAM-04: Recording: check NVR configuration, disk and retention"
+    ],
+    "passed": 4,
+    "expected": 6
+  }
+}

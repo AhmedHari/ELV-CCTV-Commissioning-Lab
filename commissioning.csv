@@ -1,0 +1,7 @@
+device,wiremap,link_up,stream_ok,recording_ok
+CAM-01,PASS,yes,yes,yes
+CAM-02,PASS,yes,yes,yes
+CAM-03,FAIL,no,no,no
+CAM-04,PASS,yes,yes,no
+CAM-05,PASS,yes,yes,yes
+CAM-06,PASS,yes,yes,yes
